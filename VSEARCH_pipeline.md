@@ -7,6 +7,8 @@ https://github.com/torognes/vsearch
 with the source of this pipeline and code here:
 https://github.com/torognes/vsearch/wiki/VSEARCH-pipeline
 
+Data are here: https://github.com/anamtk/Bioinformatics_Tutorials/tree/master/vsearch
+
 **test_sequences**: unzipped forward and reverse fastq raw sequences as I receive them from an Illumina submission for testing this pipeline
 
 **VSEARCH_pipeline**: bash script that calls both vsearch and perl (make sure you have both) to merge, filter, remove chimeras, and cluster OTUs based on a 97% OTU clustering algorithm
