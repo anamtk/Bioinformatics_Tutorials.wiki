@@ -169,7 +169,7 @@ cd bin
 There are ~22 folders in this bin folder that need to get moved to the base bin folder in the Knot directory. To do this, for each folder, type:
 
 ```
-mv [folder name] /home/ana00/bin
+mv [folder name] /home/[username]/bin
 ```
 
 Exit the blast directory by repeating the following two lines of code until you get to your base Knot directory again
